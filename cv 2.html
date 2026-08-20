@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Kayla Nur Husnah</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #4a3b40;
+            background-color: #fcfcfc;
+            padding: 30px 15px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .cv-container {
+            max-width: 700px;
+            width: 100%;
+            background: #ffffff;
+            padding: 35px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+
+        /* Header Area */
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Foto Melingkar */
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 2px solid #e8a5b8;
+            margin: 0 auto 12px auto;
+            object-fit: cover;
+            display: block;
+        }
+
+        .name {
+            font-size: 28px;
+            font-weight: normal;
+            color: #800040;
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        .divider {
+            width: 100%;
+            border-bottom: 1px solid #d87093;
+            margin: 12px 0;
+        }
+
+        /* Informasi Kontak Centered */
+        .contact-info {
+            font-size: 13px;
+            color: #5c434a;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            align-items: center;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Section Styling */
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-size: 15px;
+            font-weight: bold;
+            color: #800040;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            border-bottom: 1.5px solid #800040;
+            padding-bottom: 3px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 13px;
+            text-align: justify;
+            line-height: 1.5;
+            color: #3d2e33;
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        li {
+            font-size: 13px;
+            margin-bottom: 8px;
+            color: #3d2e33;
+            line-height: 1.4;
+        }
+
+        .item-title {
+            font-weight: bold;
+            color: #800040;
+        }
+
+        .item-desc {
+            color: #5c434a;
+            margin-top: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        <!-- Header Section -->
+        <div class="header">
+            <!-- Ganti src dengan link/path foto kamu -->
+            <img src="foto-profil.jpg" alt="Kayla Nur Husnah" class="avatar">
+            
+            <h1 class="name">Kayla Nur<br>Husnah</h1>
+            
+            <div class="divider"></div>
+
+            <div class="contact-info">
+                <div class="contact-item">📞 +62 821 7842 1385</div>
+                <div class="contact-item">✉️ Kaylanurhusnah73@gmail.com</div>
+                <div class="contact-item">📍 Galang Kota, 20585</div>
+            </div>
+
+            <div class="divider"></div>
+        </div>
+
+        <!-- Profil -->
+        <div class="section">
+            <div class="section-title">PROFIL</div>
+            <p>
+                Saya siswi SMK AKP Galang jurusan Rekayasa Perangkat Lunak (RPL) dengan pengalaman Praktik Kerja Lapangan di PT Brata Mitra Nusantara dan LKP Utama Jaya. Terbiasa membangun aplikasi web menggunakan HTML, CSS (Bootstrap), PHP, dan MySQL, termasuk merancang antarmuka e-commerce serta sistem pengelolaan data. Siap berkontribusi aktif dan terus berkembang di bidang web development.
+            </p>
+        </div>
+
+        <!-- Pendidikan -->
+        <div class="section">
+            <div class="section-title">PENDIDIKAN</div>
+            <p class="item-title">SMK - Rekayasa Perangkat Lunak</p>
+        </div>
+
+        <!-- Pengalaman -->
+        <div class="section">
+            <div class="section-title">PENGALAMAN</div>
+            <ul>
+                <li>
+                    <span class="item-title">PKL – PT Brata Mitra Nusantara & LKP Utama Jaya</span>
+                    <div class="item-desc">Mengelola rekapitulasi data administrasi dan menyusun laporan teknis harian.</div>
+                </li>
+                <li>
+                    <span class="item-title">Front-End Developer – Web Toko Buku Literasi</span>
+                    <div class="item-desc">Merancang tampilan antarmuka web responsif berbasis HTML, CSS, dan Bootstrap.</div>
+                </li>
+                <li>
+                    <span class="item-title">Back-End Developer – Sistem Informasi Pengelolaan Data</span>
+                    <div class="item-desc">Membangun logika sistem dan integrasi basis data (CRUD) menggunakan PHP dan MySQL.</div>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Kemampuan -->
+        <div class="section">
+            <div class="section-title">KEMAMPUAN</div>
+            <ul>
+                <li><span class="item-title">Pemrograman Web:</span> HTML, CSS, PHP, MySQL, Bootstrap</li>
+                <li><span class="item-title">Pengelolaan Data:</span> Perancangan Database (CRUD) & Administrasi Digital</li>
+                <li><span class="item-title">Desain & Seni:</span> Menggambar & Melukis (Kreativitas Visual)</li>
+                <li><span class="item-title">Soft Skills:</span> Problem Solving, Kerja Sama Tim, Manajemen Waktu</li>
+            </ul>
+        </div>
+
+        <!-- Pelatihan dan Sertifikasi -->
+        <div class="section">
+            <div class="section-title">PELATIHAN DAN SERTIFIKASI</div>
+            <ul>
+                <li>
+                    <span class="item-title">Praktik Kerja Lapangan (PKL) – PT Brata Mitra Nusantara & LKP Utama Jaya</span>
+                    <div class="item-desc">Verifikasi kompetensi industri dalam administrasi data dan pengembangan sistem informasi web.</div>
+                </li>
+                <li>
+                    <span class="item-title">Pelatihan Web Development & Database</span>
+                </li>
+                <li>
+                    <span class="item-title">Pelatihan Praktik Pemrograman Web</span>
+                    <div class="item-desc">Penguasaan HTML, CSS, PHP, MySQL, Bootstrap, dan pembuatan antarmuka responsif.</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
